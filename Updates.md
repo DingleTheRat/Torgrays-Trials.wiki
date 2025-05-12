@@ -1,5 +1,3 @@
-
-## Updates
 - ### Alpha-1.0 - Initial Release
   - Tile rendering and movement
 - ### Alpha-1.1 - The Darkness Update
